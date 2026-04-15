@@ -1,0 +1,78 @@
+/* SFONDO GENERALE */
+body {
+  background: linear-gradient(to right, #f8f9fa, #e9ecef);
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+/* CARD LIBRI */
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* HOVER CARD */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* IMMAGINE */
+.card img {
+  border-bottom: 1px solid #ddd;
+}
+
+.book-img {
+  height: 300px;
+  width: 100%;
+  object-fit: contain;
+  background: linear-gradient(to bottom, #ffffff, #f1f1f1);
+  padding: 10px;
+}
+
+/* TITOLO */
+.card-title {
+  font-size: 14px;
+  font-weight: bold;
+  min-height: 40px;
+}
+
+/* PREZZO */
+.card p {
+  color: #28a745;
+  font-size: 16px;
+}
+
+/* BOTTONI */
+.btn {
+  border-radius: 20px;
+  transition: all 0.2s ease;
+}
+
+/* HOVER BOTTONI */
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* CARRELLO */
+#cart {
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+/* ELEMENTI CARRELLO */
+.list-group-item {
+  font-size: 14px;
+}
+
+/* BADGE CARRELLO */
+#cart-count {
+  font-size: 14px;
+  padding: 6px 10px;
+}
